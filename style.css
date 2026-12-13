@@ -1,0 +1,450 @@
+
+/* Basic page styling */
+
+body {
+    background-color: #080B18;
+    color: #FFFFFF;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+/* COSMIC HEADER */
+
+header {
+    background: linear-gradient(135deg, #111827, #191438);
+    padding: 25px;
+    border: 1px solid #26365c;
+    border-radius: 12px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* Main dashboard title */
+
+header h1 {
+    color: #00FFFF;
+    font-size: 28px;
+    letter-spacing: 3px;
+    text-shadow: 0 0 12px #00FFFF;
+}
+
+/* Dashboard subtitle */
+
+header p {
+    color: #A5B4FC;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    main {
+        flex-direction: column;
+    }
+
+    .panel {
+        min-height: 200px;
+    }
+
+    header h1 {
+        font-size: 21px;
+    }
+
+}
+
+/* GALAXY MAP */
+
+.galaxy-panel {
+    overflow: hidden;
+}
+
+.planet-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin-top: 35px;
+    justify-items: center;
+}
+/* COMMON PLANET DESIGN */
+
+.planet {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.planet span {
+    font-size: 27px;
+}
+
+.planet h3 {
+    font-size: 12px;
+    margin: 7px 0 0;
+    color: white;
+}
+
+/* FOUR PLANET COLOURS */
+
+.studies {
+    background: radial-gradient(circle, #60A5FA, #172554);
+    box-shadow: 0 0 22px #3B82F6;
+}
+
+.personal {
+    background: radial-gradient(circle, #E879F9, #581C87);
+    box-shadow: 0 0 22px #C026D3;
+}
+
+.projects {
+    background: radial-gradient(circle, #22D3EE, #164E63);
+    box-shadow: 0 0 22px #06B6D4;
+}
+
+.work {
+    background: radial-gradient(circle, #A78BFA, #312E81);
+    box-shadow: 0 0 22px #8B5CF6;
+}
+
+/* HOVER EFFECT */
+
+.planet:hover {
+    transform: scale(1.08);
+}
+
+/* MISSION DETAILS */
+
+#mission-details {
+    margin-top: 35px;
+    padding: 20px;
+    background: #0B1020;
+    border: 1px solid #29365A;
+    border-radius: 12px;
+    text-align: left;
+}
+
+#mission-details h3 {
+    color: #00FFFF;
+    letter-spacing: 1px;
+}
+
+#mission-details ul {
+    padding-left: 22px;
+}
+
+#mission-details li {
+    color: #C4B5FD;
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+/* COMPLETED MISSIONS */
+
+.completed {
+    text-decoration: line-through;
+    opacity: 0.5;
+}
+/* ADD NEW MISSION */
+
+.add-mission {
+    margin-top: 20px;
+    padding: 20px;
+    background: #111827;
+    border: 1px solid #29365A;
+    border-radius: 12px;
+}
+
+.add-mission h3 {
+    color: #00FFFF;
+}
+
+#mission-input {
+    width: 90%;
+    padding: 12px;
+    background: #080B18;
+    border: 1px solid #3B82F6;
+    border-radius: 6px;
+    color: white;
+    outline: none;
+}
+
+#add-mission-btn {
+    margin-top: 12px;
+    padding: 10px 16px;
+    background: #164E63;
+    border: 1px solid #22D3EE;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+}
+
+#add-mission-btn:hover {
+    background: #0E7490;
+}
+
+/* STELLAR SYSTEM TELEMETRY */
+
+.telemetry-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.stat-card {
+    background: #111827;
+    border: 1px solid #493B78;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+}
+
+.stat-card h3 {
+    color: #A78BFA;
+    font-size: 13px;
+}
+
+.stat-card p {
+    color: #E9D5FF;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.progress-section {
+    margin-top: 30px;
+    padding: 15px;
+    background: #111827;
+    border-radius: 10px;
+}
+
+.progress-section h3 {
+    color: #C4B5FD;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 14px;
+    background: #293047;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#progress-fill {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg, #8B5CF6, #22D3EE);
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+
+#progress-text {
+    color: #C4B5FD;
+    font-size: 14px;
+    margin-top: 12px;
+}
+
+@media (max-width: 500px) {
+    .telemetry-stats {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* MISSION DELETE BUTTON */
+
+.delete-mission-btn {
+    background: #3B1830;
+    border: 1px solid #A85575;
+    border-radius: 6px;
+    padding: 6px 10px;
+    color: white;
+    cursor: pointer;
+    margin-left: 12px;
+    transition: 0.3s ease;
+}
+
+.delete-mission-btn:hover {
+    background: #991B4D;
+    box-shadow: 0 0 10px rgba(244, 63, 94, 0.5);
+}
+
+#mission-details li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+/* MISSION ACTION BUTTONS */
+
+.mission-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.edit-mission-btn {
+    background: #292044;
+    border: 1px solid #8B5CF6;
+    border-radius: 6px;
+    padding: 6px 10px;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.edit-mission-btn:hover {
+    background: #6D28D9;
+    box-shadow: 0 0 10px rgba(139, 92, 246, 0.5);
+}
+
+/* =================================
+   STELLAR - MISSION PRIORITY SYSTEM
+================================= */
+
+#mission-priority,
+.priority-select {
+    background: #17132B;
+    color: #E9D5FF;
+    border: 1px solid #8B5CF6;
+    border-radius: 6px;
+    padding: 8px;
+    cursor: pointer;
+    margin-top: 8px;
+}
+
+#mission-priority {
+    width: 100%;
+    margin-bottom: 12px;
+}
+
+.priority-label {
+    font-size: 10px;
+    font-weight: bold;
+    padding: 5px 8px;
+    border-radius: 6px;
+    white-space: nowrap;
+}
+
+.priority-high {
+    color: #FCA5A5;
+    background: #451A24;
+    border: 1px solid #EF4444;
+}
+
+.priority-medium {
+    color: #FDE68A;
+    background: #422F13;
+    border: 1px solid #EAB308;
+}
+
+.priority-low {
+    color: #86EFAC;
+    background: #143426;
+    border: 1px solid #22C55E;
+}
+
+.priority-select {
+    font-size: 11px;
+    max-width: 105px;
+}
+
+.mission-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.edit-mission-btn {
+    background: #292044;
+    border: 1px solid #8B5CF6;
+    border-radius: 6px;
+    padding: 6px 10px;
+    color: white;
+    cursor: pointer;
+}
+
+.delete-mission-btn {
+    background: #3B1830;
+    border: 1px solid #A85575;
+    border-radius: 6px;
+    padding: 6px 10px;
+    color: white;
+    cursor: pointer;
+}
+
+#mission-details li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+/* MISSION DEADLINE STATUS */
+
+.deadline-status {
+    font-size: 12px;
+    margin: 8px 0;
+    color: #C4B5FD;
+    font-weight: bold;
+}
+
+.deadline-edit-btn {
+    background: #17132B;
+    color: #67E8F9;
+    border: 1px solid #06B6D4;
+    border-radius: 6px;
+    padding: 6px 9px;
+    cursor: pointer;
+}
+
+.deadline-edit-btn:hover {
+    background: #164E63;
+}
+
+/* MISSION SEARCH AND FILTERS */
+
+.mission-filters {
+    margin: 20px 0;
+    padding: 15px;
+    background: #111827;
+    border: 1px solid #26365A;
+    border-radius: 10px;
+}
+
+.mission-filters h3 {
+    color: #67E8F9;
+    margin-top: 0;
+}
+
+.mission-filters input,
+.mission-filters select {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    margin: 10px 0;
+    padding: 10px;
+    background: #17132B;
+    color: #E9D5FF;
+    border: 1px solid #8B5CF6;
+    border-radius: 6px;
+}
+
+.filter-count {
+    color: #A5B4FC;
+    font-size: 12px;
+}
+
+.no-missions {
+    color: #C4B5FD;
+    text-align: center;
+    padding: 20px;
+}

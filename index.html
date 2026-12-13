@@ -1,0 +1,171 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STELLAR | Make Every Day Shine</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top dashboard area -->
+    <header>
+        <h1>✦ STELLAR ✦</h1>
+        <p>Make every day shine.</p>
+    </header>
+
+    <!-- Main dashboard area -->
+    <main>
+        <aside class="panel mission-panel">
+            <h2>Mission Deployment</h2>
+            <p>Manage your missions here.</p>
+        </aside>
+
+        <section class="panel galaxy-panel">
+
+            <h2>Galaxy Map</h2>
+            <p>Your universe awaits.</p>
+
+            <!-- Four planets -->
+            <div class="planet-grid">
+
+                <div class="planet studies" data-category="studies">
+                    <span>📘</span>
+                    <h3>Studies</h3>
+                </div>
+
+                <div class="planet personal" data-category="personal">
+                    <span>💜</span>
+                    <h3>Personal</h3>
+                </div>
+
+                <div class="planet projects" data-category="projects">
+                    <span>🚀</span>
+                    <h3>Projects</h3>
+                </div>
+
+                <div class="planet work" data-category="work">
+                    <span>💼</span>
+                    <h3>Work</h3>
+                </div>
+
+            </div>
+
+            <!-- Mission details -->
+            <!-- Mission Search and Filters -->
+
+<div class="mission-filters">
+
+    <h3>Mission Search & Filters</h3>
+
+    <input
+        type="text"
+        id="mission-search"
+        placeholder="🔍 Search missions..."
+    >
+
+    <select id="priority-filter">
+        <option value="all">All Priorities</option>
+        <option value="high">🔴 High Priority</option>
+        <option value="medium">🟡 Medium Priority</option>
+        <option value="low">🟢 Low Priority</option>
+    </select>
+
+    <select id="status-filter">
+        <option value="all">All Missions</option>
+        <option value="completed">Completed</option>
+        <option value="pending">Pending</option>
+        <option value="overdue">Overdue</option>
+    </select>
+
+</div>
+
+<!-- Mission details -->
+<div id="mission-details">
+    <h3>Select a planet</h3>
+    <p>Your missions will appear here.</p>
+</div>
+
+            <!-- Add new mission -->
+            <div class="add-mission">
+                <h3>Deploy New Mission</h3>
+
+                <input
+                    type="text"
+                    id="mission-input"
+                    placeholder="Enter your mission..."
+                >
+
+                <!-- Mission Priority -->
+                <label for="mission-priority">Select Priority:</label>
+
+               <select id="mission-priority">
+    <option value="high">🔴 High Priority</option>
+    <option value="medium" selected>🟡 Medium Priority</option>
+    <option value="low">🟢 Low Priority</option>
+</select>
+
+<!-- Mission Deadline -->
+
+<label for="mission-deadline">Set Mission Deadline:</label>
+
+<input
+    type="date"
+    id="mission-deadline"
+>
+
+<button id="add-mission-btn">+ Add Mission</button>
+            </div>
+
+        </section>
+
+        
+<section class="panel telemetry-panel">
+
+    <h2>System Telemetry</h2>
+    <p>Monitor your productivity across the galaxy.</p>
+
+    <div class="telemetry-stats">
+
+        <div class="stat-card">
+            <h3>Total Missions</h3>
+            <p id="total-missions">0</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Completed</h3>
+            <p id="completed-missions">0</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Pending</h3>
+            <p id="pending-missions">0</p>
+        </div>
+
+    </div>
+
+    <div class="progress-section">
+        <h3>Overall Progress</h3>
+
+        <div class="progress-bar">
+            <div id="progress-fill"></div>
+        </div>
+
+        <p id="progress-text">0% Completed</p>
+    </div>
+
+</section>
+
+    </main>
+
+    <!-- Bottom dashboard area -->a
+    <footer>
+        <p>STELLAR | Mission Activity | System Alerts</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
